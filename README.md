@@ -110,7 +110,6 @@ Example Response
 * Global exception handling for consistent API responses
 
 ---
----
 
 ## 👨‍💻 Developer
 
